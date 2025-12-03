@@ -1,0 +1,16 @@
+PAGE FAULT: PID 1 VA=0x1000
+  Loaded into frame 0, PA=0x0
+PAGE FAULT: PID 1 VA=0x2004
+  Loaded into frame 1, PA=0x1004
+PAGE FAULT: PID 2 VA=0x1000
+  Loaded into frame 2, PA=0x2000
+PAGE FAULT: PID 3 VA=0xf000
+  Loaded into frame 3, PA=0x3000
+PAGE FAULT: PID 1 VA=0x3008
+  Loaded into frame 4, PA=0x4008
+
+===== Simulation Results =====
+TLB Hits:      0
+TLB Misses:    5
+Page Faults:   5
+Evictions:     0
